@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude for Biomedical Research</title>
+<meta name="claude:search" content="Website for a one-day hands-on workshop on using Claude in biomedical research, at the School of Medical Sciences, Universiti Sains Malaysia, on 29 December 2026. It shows the programme, speakers, what to prepare before coming (including a Claude Pro subscription), session materials, templates and resources. Dark purple and orange, like the event poster.">
+<meta name="description" content="One-day hands-on workshop, 29 December 2026, School of Medical Sciences (PPSP), Universiti Sains Malaysia. Programme, speakers, preparation checklist and materials.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@600;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a faculty workshop, confident and practical
+   IDEA the event poster and printed programme card, carried onto the web
+   PICTURE the hero: a programme timeline of the day drawn as a single route from 8.30 to 4.45
+   COLOUR night navy ground, USM purple #45286B fields, orange #E87722 accent, white ink
+   TYPE Figtree 800 display + Source Sans 3 text
+   LAYOUT title and key facts across the top, the day's route full width beneath; phone stacks */
+:root{--bg:#0f0b24;--bg2:#17113a;--pu:#45286B;--pu2:#7b4fc0;--or:#E87722;--ink:#f4f0fb;--mut:#c3b8dc;--line:#2e2559;--card:#1b1442}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:Figtree,system-ui,sans-serif;line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h1{font-size:clamp(36px,6vw,64px);font-weight:800}
+h1 span{display:block;color:var(--or);font-size:.62em;margin-top:8px}
+h2{font-size:clamp(28px,3.8vw,42px);font-weight:800;margin-bottom:14px}
+h3{font-size:20px;font-weight:600;margin-bottom:6px}
+p{margin:0 0 12px;max-width:70ch}
+a{color:#ffb27a}
+a:focus-visible,button:focus-visible{outline:3px solid var(--or);outline-offset:2px}
+.band{padding-block:clamp(36px,5vw,76px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.mut{color:var(--mut)}
+.note{font-size:14px;color:var(--mut)}
+nav{position:sticky;top:0;z-index:9;background:rgba(15,11,36,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav .in{display:flex;flex-wrap:wrap;align-items:center;gap:2px 18px;padding:8px max(5vw,16px)}
+nav b{font-family:Figtree,sans-serif;font-weight:800;margin-right:auto;font-size:17px}
+nav a{color:var(--ink);text-decoration:none;padding:10px 2px;font-weight:600;font-size:16px;border-bottom:3px solid transparent}
+nav a:hover{border-bottom-color:var(--or)}
+.hero{background:radial-gradient(120% 90% at 85% 0%,#3a2170 0%,transparent 60%),var(--bg)}
+.logos{background:linear-gradient(90deg,#e7748d,#9b5de5);border-radius:12px;padding:6px 10px;display:inline-block;margin-bottom:22px}
+.logos img{height:clamp(44px,7vw,74px);width:auto}
+.top{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:28px 56px;align-items:end}
+.cluster{font-weight:600;color:var(--mut);margin-bottom:10px}
+.facts{list-style:none;margin:0;padding:22px;background:var(--card);border:1px solid var(--line);border-radius:14px;display:grid;gap:10px}
+.facts li{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:10px}
+.facts b{color:var(--mut);font-weight:600}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border-radius:8px;font-weight:700;text-decoration:none;border:2px solid var(--or);font-size:16px;font-family:inherit;cursor:pointer}
+.btn.p{background:var(--or);color:#1a0f00}
+.btn.g{background:transparent;color:var(--ink)}
+.route{margin-top:clamp(28px,4vw,48px);background:var(--pu);border-radius:16px;padding:22px clamp(14px,2.4vw,28px) 18px;overflow-x:auto}
+.route ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(8,minmax(118px,1fr));gap:0;min-width:940px;position:relative}
+.route ol::before{content:"";position:absolute;left:12px;right:12px;top:15px;height:4px;background:var(--or);border-radius:2px}
+.route li{position:relative;padding:38px 10px 0 0}
+.route li::before{content:"";position:absolute;top:7px;left:4px;width:20px;height:20px;border-radius:50%;background:var(--pu);border:4px solid var(--or)}
+.route li.k::before{background:var(--or)}
+.route li.br::before{border-color:#c9b6ee;background:#c9b6ee}
+.route time{display:block;font-family:Figtree,sans-serif;font-weight:800;font-size:18px;white-space:nowrap}
+.route span{display:block;font-size:15px;line-height:1.3;color:#e8def8}
+.route .who{font-size:13px;color:#c9b6ee;margin-top:4px}
+.pro{background:var(--or);color:#1a0f00}
+.pro .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:24px 48px;align-items:center}
+.pro h2{margin:0}
+.pro p{margin:0}
+.pro a{color:#1a0f00;font-weight:700}
+.alt{background:var(--bg2)}
+.prog{width:100%;border-collapse:collapse;font-size:16px}
+.prog th{text-align:left;font-family:Figtree,sans-serif;font-size:15px;color:var(--mut);padding:10px 12px;border-bottom:2px solid var(--pu2)}
+.prog td{padding:14px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+.prog td:first-child{white-space:nowrap;font-weight:700;width:9em}
+.prog tr.br td{color:var(--mut);font-style:italic;background:rgba(232,119,34,.07)}
+.prog .s{font-weight:700;font-size:17px}
+.prog ul{margin:6px 0 0;padding-left:18px;color:var(--mut);font-size:15px}
+.sp{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px}
+@media(max-width:1000px){.sp{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){.sp{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
+.sp figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.sp img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top}
+.sp figcaption{padding:12px 14px 14px}
+.sp .r{display:inline-block;font-size:13px;font-weight:700;background:var(--pu);color:#fff;border-radius:4px;padding:1px 8px;margin-bottom:6px}
+.sp .n{font-weight:700;line-height:1.25}
+.sp .t{font-size:14px;color:var(--mut);margin-top:4px;line-height:1.35}
+.steps{list-style:none;counter-reset:s;margin:0;padding:0;display:grid;gap:14px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+.steps li::before{content:counter(s);width:40px;height:40px;border-radius:50%;background:var(--or);color:#1a0f00;font:800 19px Figtree,sans-serif;display:grid;place-items:center}
+.steps li.must{border-color:var(--or)}
+.steps h3{margin-bottom:4px}
+.steps p{margin:0;color:var(--mut)}
+.steps p a{color:#ffb27a}
+.two{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:40px;align-items:start}
+.mats{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:16px}
+.mat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;display:flex;flex-direction:column;gap:6px}
+.mat .st{font-size:14px;color:var(--mut);margin-top:auto;padding-top:8px;border-top:1px solid var(--line)}
+.res{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:4px 28px}
+.res li{padding:12px 0;border-bottom:1px solid var(--line)}
+.res a{font-weight:700}
+.res span{display:block;font-size:15px;color:var(--mut)}
+.rules{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:18px}
+.rules div{border-top:3px solid var(--or);padding-top:12px}
+.rules p{color:var(--mut);font-size:16px}
+code{background:#251c52;padding:1px 6px;border-radius:4px;font-size:.92em;overflow-wrap:anywhere}
+footer{background:#0a0719;color:var(--mut);font-size:15px}
+footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px}
+@media(max-width:900px){.top,.pro .in,.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){nav b{width:100%}nav a{font-size:15px;padding:6px 2px}.prog thead{display:none}.prog tr{display:grid;padding:10px 0;border-bottom:1px solid var(--line)}.prog td{border:0;padding:3px 0;width:auto!important}.facts li{grid-template-columns:minmax(0,1fr);gap:0}.route ol{grid-template-columns:minmax(0,1fr);min-width:0;gap:14px}.route ol::before{left:14px;right:auto;top:12px;bottom:12px;width:4px;height:auto}.route li{padding:0 0 0 40px}.route li::before{top:2px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav aria-label="Main"><div class="in"><b>Claude for Biomedical Research</b><a href="#programme">Programme</a><a href="#speakers">Speakers</a><a href="#prepare">Before you come</a><a href="#materials">Materials</a><a href="#resources">Resources</a></div></nav>
+
+<header class="band hero" id="home"><div class="in">
+ <div class="logos"><img src="assets/img/logos.png" alt="Universiti Sains Malaysia, APEX and School of Medical Sciences (PPSP) logos" width="645" height="118"></div>
+ <div class="top">
+  <div>
+   <div class="cluster">Digital Science and Health Profession Cluster</div>
+   <h1>Claude for Biomedical Research<span>From Data to Digital Solutions</span></h1>
+   <p class="mut" style="margin-top:16px;font-size:19px">A one-day hands-on workshop for academic and clinical researchers at the School of Medical Sciences, USM.</p>
+  </div>
+  <div>
+   <ul class="facts">
+    <li><b>Date</b><span>Tuesday, 29 December 2026</span></li>
+    <li><b>Time</b><span>8.30 am to 4.50 pm</span></li>
+    <li><b>Venue</b><span>Bilik Persidangan PPSP, Health Campus, Kubang Kerian, and online via Webex</span></li>
+    <li><b>Seats</b><span>25 face to face</span></li>
+    <li><b>Fee</b><span>No registration fee</span></li>
+   </ul>
+   <div class="cta"><a class="btn p" href="https://tinyurl.com/claude-ppsp">Register now</a><a class="btn g" href="#prepare">How to prepare</a></div>
+  </div>
+ </div>
+ <div class="route" aria-label="The day at a glance"><ol>
+  <li><time>8.30</time><span>Registration and setup</span></li>
+  <li class="k"><time>9.00</time><span>Overview, then Getting started with Claude</span><div class="who">Prof Dr Kamarul Imran Musa</div></li>
+  <li class="k"><time>10.15</time><span>Predicting biomedical outcomes</span><div class="who">Dr Tengku Ahmad Damitri</div></li>
+  <li class="k"><time>11.30</time><span>Modelling complex biomedical data</span><div class="who">Assoc Prof Dr Wong Kah Keng</div></li>
+  <li class="br"><time>12.30</time><span>Lunch and prayer break</span></li>
+  <li class="k"><time>2.00</time><span>Making sense of statistical models</span><div class="who">Dr Wan Nor Arifin</div></li>
+  <li class="k"><time>3.00</time><span>Digital health solutions, then Innovation clinic</span><div class="who">Dr Afiq Izzudin, all speakers</div></li>
+  <li><time>4.30</time><span>Wrap-up and closing</span></li>
+ </ol></div>
+</div></header>
+
+<section class="pro"><div class="band in">
+ <h2>Subscribe to Claude Pro before the day</h2>
+ <p>The hands-on sessions use Projects, Claude Desktop, connectors and longer analysis tasks, which need a paid plan. Claude Pro costs USD 20 a month, or USD 17 a month billed yearly. A one-month subscription covers the workshop. See <a href="https://claude.com/pricing">claude.com/pricing</a> and the full checklist below.</p>
+</div></section>
+
+<section class="band" id="programme"><div class="in">
+ <h2>Programme</h2>
+ <div style="overflow-x:auto"><table class="prog">
+  <thead><tr><th>Time</th><th>Session and speaker</th><th>What you will do</th></tr></thead>
+  <tbody id="prog"></tbody>
+ </table></div>
+</div></section>
+
+<section class="band alt" id="speakers"><div class="in">
+ <h2>Speakers and moderator</h2>
+ <div class="sp" id="sp"></div>
+</div></section>
+
+<section class="band" id="prepare"><div class="in two">
+ <div>
+  <h2>Before you come</h2>
+  <p class="mut">Please finish steps 1 to 4 at least a day before the workshop, so the morning hands-on starts on time.</p>
+  <ol class="steps">
+   <li class="must"><div><h3>Subscribe to Claude Pro</h3><p>Sign in or create an account at <a href="https://claude.ai">claude.ai</a>, then upgrade at <a href="https://claude.ai/upgrade">claude.ai/upgrade</a>. Pro adds more usage, Projects, more Claude models, Claude Code and Claude Science. USD 20 a month (<a href="https://support.claude.com/en/articles/8325606-what-is-the-pro-plan">what Pro includes</a>).</p></div></li>
+   <li><div><h3>Install Claude Desktop</h3><p>Download it for Windows or macOS from <a href="https://claude.com/download">claude.com/download</a> and sign in with the same account. We will connect it to a folder on your laptop.</p></div></li>
+   <li><div><h3>Connect PubMed</h3><p>Open <a href="https://claude.ai/directory/pubmed">claude.ai/directory/pubmed</a> and click Connect. Anthropic's <a href="https://claude.com/resources/tutorials/using-the-pubmed-connector-in-claude">PubMed connector tutorial</a> shows how to use it.</p></div></li>
+   <li><div><h3>Create a GitHub account (optional)</h3><p>Useful for the afternoon sessions on code and digital health prototypes. Sign up free at <a href="https://github.com/signup">github.com</a>.</p></div></li>
+   <li><div><h3>Bring your laptop and a research idea</h3><p>Bring a charged laptop and charger. Think of one question from your own research to work on in the Innovation Clinic. Use only simulated or de-identified data.</p></div></li>
+  </ol>
+ </div>
+ <div>
+  <h2>Ground rules</h2>
+  <div class="rules" style="grid-template-columns:minmax(0,1fr)">
+   <div><h3>No identifiable patient data</h3><p>Never upload names, IC numbers, MRNs or images that identify a person. Workshop datasets are simulated.</p></div>
+   <div><h3>Check every reference</h3><p>Verify each citation against PubMed or the journal before it goes into a proposal, thesis or paper.</p></div>
+   <div><h3>Re-run the analysis</h3><p>Treat generated code and statistics as a draft. Run it yourself and read the output.</p></div>
+   <div><h3>You remain the author</h3><p>AI tools cannot be authors. Disclose their use as your journal requires (<a href="https://www.icmje.org/recommendations/">ICMJE</a>), and describe it in ethics applications to JEPeM-USM where it touches study data.</p></div>
+  </div>
+ </div>
+</div></section>
+
+<section class="band alt" id="materials"><div class="in">
+ <h2>Session materials</h2>
+ <p class="mut">Slides, datasets and code for each session will be added here as speakers share them. Everything is also kept in the <a href="https://github.com/drkamarul/Claude-for-Biomedical-Research">GitHub repository</a>.</p>
+ <div class="mats" id="mats" style="margin-top:18px"></div>
+</div></section>
+
+<section class="band" id="resources"><div class="in">
+ <h2>Resources</h2>
+ <ul class="res">
+  <li><a href="https://academy.claude.com">Anthropic Academy</a><span>Free courses and tutorials on using Claude, from Anthropic.</span></li>
+  <li><a href="https://support.claude.com">Claude Help Center</a><span>Plans, Projects, files, memory, connectors and privacy settings.</span></li>
+  <li><a href="https://www.anthropic.com/news/claude-for-life-sciences">Claude for Life Sciences</a><span>Anthropic's announcement of connectors and skills for scientific work.</span></li>
+  <li><a href="https://claude.com/resources/tutorials/using-the-pubmed-connector-in-claude">Using the PubMed connector</a><span>Step-by-step tutorial for literature searches inside Claude.</span></li>
+  <li><a href="https://docs.claude.com/en/home">Claude Docs</a><span>Prompting guides, Claude Code, skills and agents, for those who script their work.</span></li>
+  <li><a href="templates/CLAUDE.md">Sample CLAUDE.md for a research project</a><span>A starter instructions file you can copy into your own project folder.</span></li>
+  <li><a href="templates/AGENTS.md">Sample AGENTS.md</a><span>The same instructions in the format other AI coding tools read.</span></li>
+  <li><a href="assets/img/poster.jpg">Workshop poster</a><span>Share it with colleagues.</span></li>
+ </ul>
+</div></section>
+
+<footer class="band" style="padding-block:28px"><div class="in">
+ <span>School of Medical Sciences, Universiti Sains Malaysia, Health Campus, 16150 Kubang Kerian, Kelantan.</span>
+ <span>Claude is a product of Anthropic. This workshop is organised independently by USM.</span>
+</div></footer>
+
+<script>
+{
+const P=[
+ {t:"8.30 to 8.45 am",s:"Registration and setup",w:"Secretariat and facilitators",o:["Access Claude, sample datasets and workshop materials."]},
+ {t:"8.45 to 9.00 am",s:"Opening speech",w:"Dean or Deputy Dean (Research and Innovation)",o:[]},
+ {t:"9.00 to 9.15 am",s:"Workshop overview",w:"Prof Dr Kamarul Imran Musa",o:["Understand the workshop objectives, learning flow and expected outcomes."]},
+ {t:"9.15 to 10.15 am",s:"Getting started with Claude for research",w:"Prof Dr Kamarul Imran Musa",o:["9.15: Demonstration of features, files and data, instructions, Projects and Artifacts.","9.30: Hands-on: create a project, upload files and develop instructions."]},
+ {t:"10.15 to 11.15 am",s:"Predicting biomedical outcomes with Claude",w:"Dr Tengku Ahmad Damitri Al-Astani",o:["10.15: Demonstration of predictors, predictive approaches and interpretation.","10.30: Hands-on: explore a dataset and develop a simple predictive approach."]},
+ {t:"11.15 to 11.30 am",s:"Morning break",br:1},
+ {t:"11.30 am to 12.30 pm",s:"Modelling complex biomedical data with Claude",w:"Assoc Prof Dr Wong Kah Keng",o:["11.30: Demonstration of computational and omics modelling and relationships between variables.","11.45: Hands-on: develop and examine a simple model."]},
+ {t:"12.30 to 2.00 pm",s:"Lunch and prayer break",br:1},
+ {t:"2.00 to 3.00 pm",s:"Making sense of statistical models with Claude",w:"Dr Wan Nor Arifin Wan Mansor",o:["2.00: Demonstration of model evaluation, assumptions, performance, validation and interpretation.","2.15: Hands-on: critically evaluate models and interpret outputs."]},
+ {t:"3.00 to 3.30 pm",s:"Building digital health solutions with Claude",w:"Dr Afiq Izzudin A. Rahim",o:["3.00: Demonstration of requirements, workflow logic and digital prototyping.","3.15: Guided hands-on: start building a simple prototype."]},
+ {t:"3.30 to 4.30 pm",s:"Claude Innovation Clinic: from ideas to solutions",w:"All speakers and facilitators",o:["Personalised guidance on participants' research ideas and applications.","Selected participants present their outputs for peer feedback."]},
+ {t:"4.30 to 4.45 pm",s:"Wrap-up and closing",w:"Prof Dr Kamarul Imran Musa",o:["Key takeaways, limitations, responsible use of AI and future applications."]}
+];
+const S=[
+ {r:"Moderator",n:"Dr Ahmad Shahril Ab Halim",f:"shahril",t:"Moderator for the day"},
+ {r:"Speaker",n:"Prof Dr Kamarul Imran Musa",f:"kamarul",t:"Workshop overview; Getting started with Claude for research"},
+ {r:"Speaker",n:"Assoc Prof Dr Wong Kah Keng",f:"wong",t:"Modelling complex biomedical data with Claude"},
+ {r:"Speaker",n:"Dr Wan Nor Arifin Wan Mansor",f:"arifin",t:"Making sense of statistical models with Claude"},
+ {r:"Speaker",n:"Dr Tengku Ahmad Damitri Al-Astani",f:"damitri",t:"Predicting biomedical outcomes with Claude"},
+ {r:"Speaker",n:"Dr Afiq Izzudin A. Rahim",f:"afiq",t:"Building digital health solutions with Claude"}
+];
+/* Materials: add a link object {l:"Slides",u:"materials/..."} to a session's files array when it is ready. */
+const M=[
+ {s:"Workshop overview",w:"Prof Dr Kamarul Imran Musa",files:[]},
+ {s:"Getting started with Claude for research",w:"Prof Dr Kamarul Imran Musa",files:[]},
+ {s:"Predicting biomedical outcomes with Claude",w:"Dr Tengku Ahmad Damitri Al-Astani",files:[]},
+ {s:"Modelling complex biomedical data with Claude",w:"Assoc Prof Dr Wong Kah Keng",files:[]},
+ {s:"Making sense of statistical models with Claude",w:"Dr Wan Nor Arifin Wan Mansor",files:[]},
+ {s:"Building digital health solutions with Claude",w:"Dr Afiq Izzudin A. Rahim",files:[]}
+];
+document.getElementById("prog").innerHTML=P.map(p=>p.br?`<tr class="br"><td>${p.t}</td><td colspan="2">${p.s}</td></tr>`:`<tr><td>${p.t}</td><td><div class="s">${p.s}</div><div class="mut">${p.w}</div></td><td>${p.o.length?`<ul style="margin:0">${p.o.map(x=>`<li>${x}</li>`).join("")}</ul>`:""}</td></tr>`).join("");
+document.getElementById("sp").innerHTML=S.map(s=>`<figure><img src="assets/img/${s.f}.jpg" alt="Photo of ${s.n}" width="165" height="216" loading="lazy"><figcaption><span class="r">${s.r}</span><div class="n">${s.n}</div><div class="t">${s.t}</div></figcaption></figure>`).join("");
+document.getElementById("mats").innerHTML=M.map(m=>`<div class="mat"><h3>${m.s}</h3><div class="mut" style="font-size:15px">${m.w}</div><div class="st">${m.files.length?m.files.map(f=>`<a href="${f.u}">${f.l}</a>`).join(" · "):"Coming soon"}</div></div>`).join("");
+}
+</script>
+</body>
+</html>
