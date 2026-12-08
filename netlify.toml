@@ -1,0 +1,11 @@
+# Netlify settings. Link this repo in Netlify (Add new site > Import from GitHub);
+# these values are picked up automatically.
+[build]
+  publish = "website"
+  # Copy the participant templates into the site so they can be downloaded.
+  command = "rm -rf website/templates && cp -r templates website/templates"
+
+[[headers]]
+  for = "/templates/*"
+  [headers.values]
+    Content-Type = "text/plain; charset=utf-8"
