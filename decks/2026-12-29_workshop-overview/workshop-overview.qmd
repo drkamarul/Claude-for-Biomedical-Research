@@ -1,0 +1,207 @@
+---
+title: "Claude for Biomedical Research"
+subtitle: "From Data to Digital Solutions · Workshop Overview"
+author:
+  - name: "Prof Dr Kamarul Imran Musa"
+    affiliation: "School of Medical Sciences, Universiti Sains Malaysia"
+date: "29 December 2026"
+date-format: "D MMMM YYYY"
+title-slide-attributes:
+  data-background-image: images/logo-usm-apex.png
+  data-background-size: 300px
+  data-background-position: "6% 88%"
+---
+
+## Welcome {.center}
+
+:::: {.columns}
+::: {.column width="55%"}
+- A **one-day, hands-on** workshop for academic and clinical researchers
+- Six sessions, each a short **demo** followed by **practice** on your own laptop
+- You leave with a **project**, a **workflow** and a **prototype idea** you can keep using
+:::
+::: {.column width="45%"}
+::: {.box .p}
+[Organised by]{.bh}
+Universiti Sains Malaysia · APEX · School of Medical Sciences (PPSP) · Digital Science and Health Profession Cluster
+
+Moderator: Dr Ahmad Shahril Ab Halim
+:::
+:::
+::::
+
+::: {.notes}
+[9.00 am] Welcome everyone, in the room and online. Thank the Dean and the organisers. This overview takes 15 minutes; at 9.15 we open our laptops.
+:::
+
+## What you will be able to do by 4.45 pm
+
+:::: {.columns}
+::: {.column width="33%"}
+::: {.box .p}
+[1 · Get started]{.bh}
+Set up a Claude **project** linked to a folder on your laptop, and run a reusable research workflow
+:::
+:::
+::: {.column width="33%"}
+::: {.box .o}
+[2 · Analyse and model]{.bh}
+Use Claude to **predict** outcomes, **model** complex data and **interpret** statistical models, then check the results yourself
+:::
+:::
+::: {.column width="33%"}
+::: {.box .p}
+[3 · Build]{.bh}
+Turn a research idea into a simple **digital health prototype**, with feedback in the Innovation Clinic
+:::
+:::
+::::
+
+::: {.take}
+Claude speeds up the work. You remain responsible for every number, citation and decision.
+:::
+
+::: {.notes}
+[9.02 am] Three objectives that map onto the morning, the early afternoon and the late afternoon.
+:::
+
+## The day at a glance
+
+::: {.prog}
+| Time | Session | Speaker |
+|---|---|---|
+| 9.00 am | Workshop overview | Prof Dr Kamarul Imran Musa |
+| 9.15 am | Getting started with Claude for research | Prof Dr Kamarul Imran Musa |
+| 10.15 am | Predicting biomedical outcomes with Claude | Dr Tengku Ahmad Damitri Al-Astani |
+| 11.15 am | *Morning break* | |
+| 11.30 am | Modelling complex biomedical data with Claude | Assoc Prof Dr Wong Kah Keng |
+| 12.30 pm | *Lunch and prayer break* | |
+| 2.00 pm | Making sense of statistical models with Claude | Dr Wan Nor Arifin Wan Mansor |
+| 3.00 pm | Building digital health solutions with Claude | Dr Afiq Izzudin A. Rahim |
+| 3.30 pm | Claude Innovation Clinic: from ideas to solutions | All speakers and facilitators |
+| 4.30 pm | Wrap-up and closing | Prof Dr Kamarul Imran Musa |
+:::
+
+::: {.notes}
+[9.04 am] Point out the two breaks and the Innovation Clinic at 3.30, where selected participants present their outputs.
+:::
+
+## How each session works
+
+:::: {.columns}
+::: {.column width="55%"}
+- The speaker **demonstrates** first, then you **follow along** or practise on your laptop
+- Facilitators walk the room: raise your hand when you are stuck
+- Every session has **checkpoint files**, so you can catch up if you fall behind
+- Online participants follow the shared screen and ask through the host
+:::
+::: {.column width="45%"}
+::: {.box .o}
+[One place to work today]{.bh}
+We use **Claude Desktop** and its **Code** tab, with a **project** linked to a folder on your laptop. Please do not switch to the Chat or Cowork tabs during the sessions.
+:::
+:::
+::::
+
+[Source: Get started with the desktop app, code.claude.com]{.src}
+
+::: {.notes}
+[9.06 am] One way of working all day keeps everyone on the same screen. Nobody installs R or Python: when code needs to run, the speaker runs it on their own laptop.
+:::
+
+## You need Claude Pro
+
+:::: {.columns}
+::: {.column width="55%"}
+- **USD 20 a month**, or USD 17 a month billed yearly
+- Pro includes **Claude Code** (the Code tab), **Projects**, **connectors** and **Claude Science**, all used today
+- Check your plan: your name at the bottom left of Claude Desktop shows **· Pro**
+- Not on Pro yet? Subscribe at **claude.com/pricing** before 9.15 am
+:::
+::: {.column width="45%"}
+::: {.box .p}
+[Why Pro]{.bh}
+The Code tab needs a paid plan: Pro or higher. On a free account it shows a prompt to upgrade.
+:::
+:::
+::::
+
+[Sources: Plans and pricing, claude.com; Get started with the desktop app, code.claude.com]{.src}
+
+::: {.notes}
+[9.08 am] Ask for a show of hands: who is on Pro? Anyone not on Pro pairs with a neighbour for the morning and subscribes at the break. Re-check the price on 26 December.
+:::
+
+## Checklist before 9.15 am
+
+::: {.check}
+- [ ] **Claude Pro** is active on your account
+- [ ] **Claude Desktop** is installed from **claude.com/download** (Windows or macOS) and you are signed in
+- [ ] You have opened the **Code** tab once, and you can see **Projects** in the sidebar
+- [ ] You downloaded **claude-workshop-brief.zip** from the workshop website (**Materials**) and unzipped it into **Documents**, not inside another project folder
+- [ ] Your laptop is **charged**, or plugged in
+:::
+
+::: {.take}
+USM-managed laptop? Installing Claude Desktop may need IT approval. If it is blocked, pair with a neighbour.
+:::
+
+[Source: Get started with the desktop app, code.claude.com]{.src}
+
+::: {.notes}
+[9.10 am] Give people two minutes to check. Facilitators help anyone missing a step. Projects is in beta: anyone who does not see it can still follow in the Code tab.
+:::
+
+## Ground rules for responsible use
+
+- **No identifiable patient data**, ever (PDPA 2010; JEPeM-USM approvals still apply)
+- Today's data is **simulated**, or **published aggregate estimates** cited to their source, such as GBD 2023
+- **Verify** every number and every reference Claude gives you
+- **Disclose** AI use in anything you write or submit
+- Claude Science and today's tools are for **research**, not clinical or diagnostic use
+
+::: {.notes}
+[9.12 am] This is the most important slide of the day. We come back to it at the wrap-up.
+:::
+
+## Housekeeping
+
+:::: {.columns}
+::: {.column width="50%"}
+- **Venue:** Bilik Persidangan PPSP
+- **Breaks:** 11.15 am, and 12.30 to 2.00 pm for lunch and prayer
+- **Materials:** slides, data and checkpoints on the workshop website, under **Materials**
+:::
+::: {.column width="50%"}
+- **Questions:** raise your hand, or ask a facilitator
+- **Innovation Clinic (3.30 pm):** bring one research idea you would like help with
+- Please keep phones on silent
+:::
+::::
+
+::: {.notes}
+[9.13 am] Show the website Materials section on screen. No meeting links on the slides.
+:::
+
+## Next: Getting Started with Claude for Research {.center}
+
+::: {.big-quote}
+Open Claude Desktop now. At 9.15 am we create our first project together.
+:::
+
+::: {.notes}
+[9.14 am] Hand straight into the Getting Started talk.
+:::
+
+## Sources
+
+::: {.refs}
+1. Plans and pricing. claude.com/pricing
+2. Get started with the desktop app. code.claude.com/docs/en/desktop-quickstart
+3. Download Claude. claude.com/download
+4. Workshop programme. School of Medical Sciences, Universiti Sains Malaysia, 2026
+:::
+
+::: {.notes}
+All pages opened on 11 December 2026; re-check on 26 December 2026.
+:::

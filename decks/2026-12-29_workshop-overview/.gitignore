@@ -1,0 +1,7 @@
+_output/*
+!_output/workshop-overview.pdf
+.quarto/
+*_files/
+
+/.quarto/
+**/*.quarto_ipynb
