@@ -1,0 +1,27 @@
+/*-- scss:defaults --*/
+// Deck-only additions. KIM's usm-academic.scss stays unchanged.
+
+/*-- scss:rules --*/
+@import url('https://fonts.googleapis.com/css2?family=Figtree:wght@600;700;800&family=Source+Sans+3:wght@400;600;700&display=swap');
+
+.reveal h1, .reveal h2, .reveal #title-slide .title { font-family: "Figtree", "Source Sans 3", Arial, sans-serif; }
+.reveal pre { font-size: 0.6em; box-shadow: none; border-left: 5px solid #E87722; background: #F6F3FA; width: 100%; box-sizing: border-box; padding: 10px 16px; margin: 10px 0; }
+.reveal pre code { font-size: 1em; line-height: 1.4; white-space: pre-wrap; background: transparent; max-height: none; }
+.reveal div.sourceCode { background: transparent; border: none; margin: 0; }
+.reveal section.section-purple, .reveal .slide-background.section-purple { background: #45286B; }
+.reveal .stepbar { font-size: 0.5em; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #E87722; margin-bottom: 4px; }
+.reveal .see { font-size: 0.55em; color: #6B7280; margin: 6px 0 2px 0; font-weight: 600; }
+.reveal .shot img, .reveal img.shot { max-height: 190px; width: auto; }
+.reveal .tight li { padding-top: 4px !important; padding-bottom: 4px !important; margin-bottom: 6px !important; }
+.reveal .shot-tall img, .reveal img.shot-tall { max-height: 430px; width: auto; }
+.reveal .shot-tall img, .reveal img.shot-tall { max-height: 440px !important; max-width: 100%; width: auto; border: 1px solid #E5E0EC; border-radius: 6px; }
+.reveal .shot-mid img, .reveal img.shot-mid { max-height: 330px; max-width: 100%; width: auto; border: 1px solid #E5E0EC; border-radius: 6px; }
+.reveal .shot-wide img, .reveal img.shot-wide { width: 100%; height: auto; border: 1px solid #E5E0EC; border-radius: 6px; }
+.reveal .column pre { font-size: 0.5em; }
+.reveal .column .see + p img.shot-mid { max-height: 220px; }
+.reveal .columns { align-items: flex-start; }
+.reveal .prog table { font-size: 0.72em; width: 100%; }
+.reveal .prog td, .reveal .prog th { padding: 7px 12px !important; }
+.reveal .prog td em { color: #6B7280; }
+.reveal .check ul { list-style: none; }
+.reveal .check li { font-size: 0.85em; }

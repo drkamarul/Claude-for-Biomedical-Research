@@ -1,0 +1,19 @@
+project:
+  output-dir: _output
+format:
+  revealjs:
+    theme: [default, usm-academic.scss, deck.scss]
+    logo: images/logo-usm-apex.png
+    footer: "Workshop Overview · 29 December 2026"
+    slide-number: c/t
+    width: 1280
+    height: 720
+    margin: 0.06
+    transition: none
+    hash-type: number
+    code-copy: true
+    code-line-numbers: false
+    highlight-style: github
+    embed-resources: false
+    preview-links: false
+    pdf-separate-fragments: false
