@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" font-family="Source Sans 3, Arial, sans-serif" font-size="12">
+<title>Figure 1. Age-standardised rates of stroke incidence, deaths and DALYs per 100,000, Malaysia, 1990 to 2023 (GBD 2023)</title>
+<rect width="760" height="400" fill="#ffffff"/>
+<text x="70" y="30" font-size="14" font-weight="bold" fill="#0f0b24">A. Incidence and deaths</text>
+<line x1="70" x2="350" y1="330.0" y2="330.0" stroke="#e5e5e5"/>
+<text x="64" y="334.0" text-anchor="end" fill="#444">0</text>
+<line x1="70" x2="350" y1="283.3" y2="283.3" stroke="#e5e5e5"/>
+<text x="64" y="287.3" text-anchor="end" fill="#444">50</text>
+<line x1="70" x2="350" y1="236.7" y2="236.7" stroke="#e5e5e5"/>
+<text x="64" y="240.7" text-anchor="end" fill="#444">100</text>
+<line x1="70" x2="350" y1="190.0" y2="190.0" stroke="#e5e5e5"/>
+<text x="64" y="194.0" text-anchor="end" fill="#444">150</text>
+<line x1="70" x2="350" y1="143.3" y2="143.3" stroke="#e5e5e5"/>
+<text x="64" y="147.3" text-anchor="end" fill="#444">200</text>
+<line x1="70" x2="350" y1="96.7" y2="96.7" stroke="#e5e5e5"/>
+<text x="64" y="100.7" text-anchor="end" fill="#444">250</text>
+<line x1="70" x2="350" y1="50.0" y2="50.0" stroke="#e5e5e5"/>
+<text x="64" y="54.0" text-anchor="end" fill="#444">300</text>
+<line x1="70" x2="350" y1="330" y2="330" stroke="#444"/>
+<text x="70.0" y="348" text-anchor="middle" fill="#444">1990</text>
+<text x="154.8" y="348" text-anchor="middle" fill="#444">2000</text>
+<text x="239.7" y="348" text-anchor="middle" fill="#444">2010</text>
+<text x="324.5" y="348" text-anchor="middle" fill="#444">2020</text>
+<text x="210.0" y="368" text-anchor="middle" fill="#0f0b24">Year</text>
+<text transform="translate(22,190.0) rotate(-90)" text-anchor="middle" fill="#0f0b24">Rate per 100,000 (age-standardised)</text>
+<polygon points="70.0,71.4 112.4,85.7 154.8,105.4 197.3,114.6 239.7,127.6 282.1,150.1 324.5,154.8 350.0,154.6 350.0,182.3 324.5,183.6 282.1,179.9 239.7,159.9 197.3,153.7 154.8,144.8 112.4,131.2 70.0,119.6" fill="#45286B" fill-opacity="0.18" stroke="none"/>
+<polyline points="70.0,97.9 112.4,110.9 154.8,127.3 197.3,136.3 239.7,144.9 282.1,166.3 324.5,169.8 350.0,169.7" fill="none" stroke="#45286B" stroke-width="2.5"/>
+<circle cx="70.0" cy="97.9" r="3" fill="#45286B"/>
+<circle cx="112.4" cy="110.9" r="3" fill="#45286B"/>
+<circle cx="154.8" cy="127.3" r="3" fill="#45286B"/>
+<circle cx="197.3" cy="136.3" r="3" fill="#45286B"/>
+<circle cx="239.7" cy="144.9" r="3" fill="#45286B"/>
+<circle cx="282.1" cy="166.3" r="3" fill="#45286B"/>
+<circle cx="324.5" cy="169.8" r="3" fill="#45286B"/>
+<circle cx="350.0" cy="169.7" r="3" fill="#45286B"/>
+<text x="354" y="161.7" text-anchor="end" fill="#45286B" font-weight="bold">Incidence</text>
+<polygon points="70.0,154.1 112.4,168.4 154.8,190.9 197.3,218.7 239.7,229.8 282.1,236.7 324.5,247.2 350.0,241.6 350.0,267.7 324.5,265.4 282.1,255.6 239.7,251.6 197.3,243.6 154.8,228.1 112.4,222.9 70.0,218.7" fill="#E87722" fill-opacity="0.18" stroke="none"/>
+<polyline points="70.0,189.9 112.4,198.9 154.8,210.7 197.3,230.9 239.7,241.1 282.1,245.7 324.5,256.0 350.0,255.4" fill="none" stroke="#E87722" stroke-width="2.5"/>
+<circle cx="70.0" cy="189.9" r="3" fill="#E87722"/>
+<circle cx="112.4" cy="198.9" r="3" fill="#E87722"/>
+<circle cx="154.8" cy="210.7" r="3" fill="#E87722"/>
+<circle cx="197.3" cy="230.9" r="3" fill="#E87722"/>
+<circle cx="239.7" cy="241.1" r="3" fill="#E87722"/>
+<circle cx="282.1" cy="245.7" r="3" fill="#E87722"/>
+<circle cx="324.5" cy="256.0" r="3" fill="#E87722"/>
+<circle cx="350.0" cy="255.4" r="3" fill="#E87722"/>
+<text x="354" y="247.4" text-anchor="end" fill="#E87722" font-weight="bold">Deaths</text>
+<text x="450" y="30" font-size="14" font-weight="bold" fill="#0f0b24">B. DALYs</text>
+<line x1="450" x2="730" y1="330.0" y2="330.0" stroke="#e5e5e5"/>
+<text x="444" y="334.0" text-anchor="end" fill="#444">0</text>
+<line x1="450" x2="730" y1="267.8" y2="267.8" stroke="#e5e5e5"/>
+<text x="444" y="271.8" text-anchor="end" fill="#444">1,000</text>
+<line x1="450" x2="730" y1="205.6" y2="205.6" stroke="#e5e5e5"/>
+<text x="444" y="209.6" text-anchor="end" fill="#444">2,000</text>
+<line x1="450" x2="730" y1="143.3" y2="143.3" stroke="#e5e5e5"/>
+<text x="444" y="147.3" text-anchor="end" fill="#444">3,000</text>
+<line x1="450" x2="730" y1="81.1" y2="81.1" stroke="#e5e5e5"/>
+<text x="444" y="85.1" text-anchor="end" fill="#444">4,000</text>
+<line x1="450" x2="730" y1="330" y2="330" stroke="#444"/>
+<text x="450.0" y="348" text-anchor="middle" fill="#444">1990</text>
+<text x="534.8" y="348" text-anchor="middle" fill="#444">2000</text>
+<text x="619.7" y="348" text-anchor="middle" fill="#444">2010</text>
+<text x="704.5" y="348" text-anchor="middle" fill="#444">2020</text>
+<text x="590.0" y="368" text-anchor="middle" fill="#0f0b24">Year</text>
+<text transform="translate(402,190.0) rotate(-90)" text-anchor="middle" fill="#0f0b24">Rate per 100,000 (age-standardised)</text>
+<polygon points="450.0,77.3 492.4,102.2 534.8,131.6 577.3,169.3 619.7,180.1 662.1,186.8 704.5,202.4 730.0,197.8 730.0,230.8 704.5,226.5 662.1,212.7 619.7,210.1 577.3,201.4 534.8,178.3 492.4,171.3 450.0,164.4" fill="#1f6f8b" fill-opacity="0.18" stroke="none"/>
+<polyline points="450.0,124.3 492.4,139.1 534.8,155.7 577.3,185.2 619.7,195.8 662.1,199.7 704.5,213.9 730.0,214.9" fill="none" stroke="#1f6f8b" stroke-width="2.5"/>
+<circle cx="450.0" cy="124.3" r="3" fill="#1f6f8b"/>
+<circle cx="492.4" cy="139.1" r="3" fill="#1f6f8b"/>
+<circle cx="534.8" cy="155.7" r="3" fill="#1f6f8b"/>
+<circle cx="577.3" cy="185.2" r="3" fill="#1f6f8b"/>
+<circle cx="619.7" cy="195.8" r="3" fill="#1f6f8b"/>
+<circle cx="662.1" cy="199.7" r="3" fill="#1f6f8b"/>
+<circle cx="704.5" cy="213.9" r="3" fill="#1f6f8b"/>
+<circle cx="730.0" cy="214.9" r="3" fill="#1f6f8b"/>
+<text x="734" y="206.9" text-anchor="end" fill="#1f6f8b" font-weight="bold">DALYs</text>
+<text x="70" y="392" fill="#444" font-size="11">Lines: estimates. Shaded bands: 95% uncertainty intervals. Source: IHME, GBD 2023.</text>
+</svg>

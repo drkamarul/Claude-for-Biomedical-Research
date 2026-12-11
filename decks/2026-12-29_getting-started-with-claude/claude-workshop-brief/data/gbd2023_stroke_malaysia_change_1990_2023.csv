@@ -1,0 +1,9 @@
+measure,basis,percent_change,lower,upper
+incidence,count,128.3,116.8,143.5
+incidence,age-standardised rate,-31.0,-35.0,-26.3
+prevalence,count,178.1,168.9,188.5
+prevalence,age-standardised rate,-8.0,-11.6,-4.3
+deaths,count,100.0,55.8,168.6
+deaths,age-standardised rate,-46.8,-58.7,-28.8
+dalys,count,94.6,55.6,152.3
+dalys,age-standardised rate,-44.0,-55.8,-27.6

@@ -23,7 +23,8 @@ Owner: Prof Dr Kamarul Imran Musa (GitHub `drkamarul`). Audience: academic and c
 ## Rules
 
 - **This repository is public.** Never commit participant names or contact details, registration lists,
-  unpublished results, credentials, or any patient data, even de-identified. Workshop datasets must be simulated.
+  unpublished results, credentials, or any patient data, even de-identified. Workshop datasets must be simulated,
+  or published aggregated estimates cited to their source (such as GBD).
 - Keep the site dependency-free: no frameworks, bundlers or npm packages. It must work when `website/index.html`
   is opened directly from disk.
 - Write in plain British-leaning English, the way the poster does (programme, organised, centre).
