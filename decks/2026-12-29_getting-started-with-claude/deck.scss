@@ -13,3 +13,10 @@
 .reveal .see { font-size: 0.55em; color: #6B7280; margin: 6px 0 2px 0; font-weight: 600; }
 .reveal .shot img, .reveal img.shot { max-height: 190px; width: auto; }
 .reveal .tight li { padding-top: 4px !important; padding-bottom: 4px !important; margin-bottom: 6px !important; }
+.reveal .shot-tall img, .reveal img.shot-tall { max-height: 430px; width: auto; }
+.reveal .shot-tall img, .reveal img.shot-tall { max-height: 440px !important; max-width: 100%; width: auto; border: 1px solid #E5E0EC; border-radius: 6px; }
+.reveal .shot-mid img, .reveal img.shot-mid { max-height: 330px; max-width: 100%; width: auto; border: 1px solid #E5E0EC; border-radius: 6px; }
+.reveal .shot-wide img, .reveal img.shot-wide { width: 100%; height: auto; border: 1px solid #E5E0EC; border-radius: 6px; }
+.reveal .column pre { font-size: 0.5em; }
+.reveal .column .see + p img.shot-mid { max-height: 220px; }
+.reveal .columns { align-items: flex-start; }

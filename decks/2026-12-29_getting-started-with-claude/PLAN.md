@@ -17,20 +17,22 @@ Participants follow a 4-step workflow, adapted from a model paper, to write a br
 | Time | Min | Block | Participants |
 |---|---|---|---|
 | 9.15 to 9.22 am | 7 | A. How Claude works and where you work | Watch |
-| 9.22 to 9.40 am | 18 | B. Your first project in the Code tab (steps 1 to 5) | Follow along |
-| 9.40 to 9.55 am | 15 | C. Plugins: connectors and skills (steps 6 to 10) | Follow along |
-| 9.55 to 10.15 am | 20 | D. Best practices and responsible use (step 11, then slides) | Watch; follow step 11 if ready |
+| 9.22 to 9.40 am | 18 | B. Your first project (steps 1 to 7) | Follow along |
+| 9.40 to 9.55 am | 15 | C. Plugins: connectors and skills (steps 8 to 12) | Follow along |
+| 9.55 to 10.15 am | 20 | D. Best practices and responsible use (step 13, then slides) | Watch; follow step 13 if ready |
 
 ## Settled decisions (KIM, 10 and 11 December 2026)
 
 1. The whole hour is a demo that participants follow along; no separate hands-on.
 2. Code tab only, here and for the rest of the day. Goal: comfort in the Code tab.
-3. A "project" in the Code tab = a local folder: `CLAUDE.md` is the instructions, auto memory is the
-   memory, the environment is Local, each session is a thread. The new cloud Projects (beta) get one demo slide.
-4. Start in Manual, switch to Auto at step 9. Mention Accept edits and Plan. Bypass stays off.
+3. Participants start by creating a new Project (beta) in Claude Desktop and adding the practice folder
+   under Project settings → Environment → Your computer (KIM, 11 Dec). `CLAUDE.md` in the folder is the
+   instructions, `MEMORY.md` is the memory, each conversation is a thread. Fallback without Projects:
+   Code tab → Local → select the folder.
+4. Start in Manual, switch to Auto at step 11. Mention Accept edits and Plan. Bypass stays off.
 5. Chat vs Cowork vs Code is one slide with both the separate tabs and the merged "one Claude" view.
 6. Plugins get their own 15-minute block. Participants install the PubMed connector and the grill-me
-   skill (the mattpocock-skills plugin, from + → Add plugins).
+   skill (by asking Claude to install it from Matt Pocock's GitHub, KIM 11 Dec).
 7. Claude Science is a 2-minute KIM demo inside block C.
 8. Best practices and responsible use: 20 minutes. Evals are explained with examples, no exercise.
 9. Life Sciences is folded into the plugins and Claude Science slides. No Pro-benefits slide; one
@@ -71,45 +73,48 @@ from `checkpoints/` into `output/`.
 4. Context: what fills the window; compaction; `/context`.
 5. Web vs Desktop: only Desktop reaches a local folder. Source: Claude Desktop docs.
 6. Chat vs Cowork vs Code. Sources: Academy; "Claude Cowork and chat are one Claude".
-7. Projects two ways: a local folder in the Code tab (today) vs the new cloud Projects (beta). Source: What are projects.
+7. A project in Claude Desktop: name, instructions, memory, a folder on your computer, threads. Source: What are projects.
 
-## Follow-along (steps 1 to 11)
+## Follow-along (steps 1 to 13)
 
 **Block B (18 min)**
 
-1. **Open the folder (2 min).** Unzip `claude-workshop-brief.zip`. Desktop, **Code** tab, **Local**,
-   select the folder. Check the model and that the mode is **Manual**.
-2. **First look (2 min).** "Read CLAUDE.md and README.md and tell me in five bullets what this project
-   does and what the four steps are." Approve each read.
-3. **Instructions and memory (3 min).** Environment card: **Instructions** shows `CLAUDE.md`. "Remember
-   that I write for Malaysian public health journals." Show it under **Memory**.
-4. **Workflow step 1 (6 min).** `/step1-facts`. Open `output/01_facts.md`; check one number against
+1. **Create a new project (2 min).** Sidebar → **Projects** → **New project** → name it
+   "Stroke Brief Communication" → **Create project**.
+2. **Add your folder (2 min).** Project settings → **Environment** → **Your computer: On** → **Add** →
+   **Add folder** → `Documents\claude-workshop-brief` (shows as Default).
+3. **Check the folder (1 min).** Model picker, mode **Manual**. "What folder are we working in? List its files."
+4. **First look (2 min).** "Read CLAUDE.md and README.md and tell me in five bullets what this project
+   does and what the four steps are." Approve each read; the answer may come in a thread.
+5. **Instructions and memory (2 min).** `CLAUDE.md` is the instructions. "Remember that I write for
+   Malaysian public health journals." Show it in Project settings → **Memory**.
+6. **Workflow step 1 (6 min).** `/step1-facts`. Open `output/01_facts.md`; check one number against
    `data/gbd2023_stroke_malaysia_trend.csv`.
-5. **Context and usage (3 min).** `/context` and the usage ring. KIM shows the IHME GBD connector once.
-   (2 min spare.)
+7. **Context and usage (3 min).** `/context` and the usage ring. KIM shows the IHME GBD connector once.
 
 **Block C (15 min)**
 
-6. **Connector: PubMed (2 min).** **+** → **Add connectors** → PubMed → Connect.
-7. **Workflow step 2 (4 min).** `/step2-references`. Open one DOI from `output/02_references.md`.
-8. **Skill: grill-me (4 min).** **+** → **Add plugins** → mattpocock-skills. "/grill-me Before I draft,
-   question me on the key message and the readers of this brief." Answer one round.
-9. **Workflow step 3 (3 min).** Switch to **Auto**, then `/step3-draft`. Open `output/03_figure.svg`
-   in the Browser pane (the Code tab's artifact).
-10. **Claude Science (2 min, KIM only)**, while the drafts write.
+8. **Connector: PubMed (2 min).** **+** → **Connectors** → **Browse connectors** → PubMed → Connect.
+9. **Workflow step 2 (4 min).** `/step2-references`. Open one DOI from `output/02_references.md`.
+10. **Skill: grill-me (4 min).** Ask Claude: "Install the grill-me skill from
+    https://github.com/mattpocock/skills/tree/main/skills/productivity/grill-me and any skill it calls."
+    (grill-me only calls the `grilling` skill, so Claude must fetch both.) Then "/grill-me Before I draft,
+    question me on the key message and the readers of this brief." Answer one round.
+11. **Workflow step 3 (3 min).** Switch to **Auto**, then `/step3-draft`. Open `output/03_figure.svg`.
+12. **Claude Science (2 min, KIM only)**, while the drafts write.
 
 **Block D (first 5 min)**
 
-11. **Workflow step 4 (KIM).** **+ New** session, then `/step4-review`: number check, reference check,
+13. **Workflow step 4 (KIM).** **+ New** thread, then `/step4-review`: number check, reference check,
     two reviewer subagents, correction log. This is the live eval example. Participants follow if
     ready, or open `checkpoints/04_review.md`.
 
 ## C. Plugin slides (6 slides)
 
-What a plugin is; connectors vs skills; PubMed (step 6); grill-me and why the plugin (step 8);
-workflow steps 2 and 3 (steps 7 and 9); Claude Science is a plugin too (beta, research only).
+What a plugin is; connectors vs skills; PubMed (step 8); grill-me installed by asking Claude (step 10);
+workflow steps 2 and 3 (steps 9 and 11); Claude Science is a plugin too (beta, research only).
 
-## D. Best practices and responsible use (20 min, about 8 slides after step 11)
+## D. Best practices and responsible use (20 min, about 8 slides after step 13)
 
 - **Prompting (3 slides):** clear and direct; give the reason; examples; XML tags; long documents first;
   read files before claims; direct verbs ("Write output/03_draft.md"). Source: Prompting best practices.
@@ -127,8 +132,8 @@ workflow steps 2 and 3 (steps 7 and 9); Claude Science is a plugin too (beta, re
 
 ## Build steps
 
-1. Re-check facts: Pro models, Code tab UI names, Auto mode on Pro, + menu labels, mattpocock-skills in
-   the plugin browser, Claude Science.
+1. Re-check facts: Pro models, Code tab UI names, Auto mode on Pro, + menu labels, Projects (beta) on Pro,
+   Claude Science.
 2. Set up Quarto with `usm-academic.scss` and the logo.
 3. Workflow folder: built and tested 11 December 2026. Re-run the four steps in the Code tab in the
    final week and refresh the checkpoints if the output changes.
@@ -145,10 +150,10 @@ Timeline: first draft within one working day of go; final by 22 December 2026; f
 | UI names or features change before 29 December | Final fact check on 26 December; screenshots that week |
 | A USM laptop can't install Claude Desktop | Install early (Overview checklist); watch the projector |
 | Auto mode isn't offered on an account | Stay in Manual or Accept edits |
-| Slow Wi-Fi with 25 people | Copy `checkpoints/02_references.md` instead of step 7; PDF of the deck |
-| 33 minutes is tight for 10 steps, and drafts take a few minutes | Checkpoints for every step; Claude Science runs while drafts write; steps 3 and 5 can be cut |
-| mattpocock-skills isn't in the plugin browser | `plugin-fallback/` zip; re-check on 26 December |
-| A participant runs the plugin's setup command | Step 8 slide says to ignore it; Esc or + New |
+| Slow Wi-Fi with 25 people | Copy `checkpoints/02_references.md` instead of step 9; PDF of the deck |
+| 33 minutes is tight for 12 steps, and drafts take a few minutes | Checkpoints for every step; Claude Science runs while drafts write; steps 3 and 5 can be cut or shortened |
+| Claude installs grill-me without the `grilling` skill it calls | Prompt says "and any skill it calls"; if not, ask "also install grilling from the same repo" |
+| A participant has no Projects (beta) yet | Code tab → Local → select the folder; the later steps are the same |
 | A draft has a wrong number or reference | The teaching point: step 4 catches it |
 | GBD numbers quoted outside the workshop as new results | README says it is practice; figures are published GBD 2023 estimates with their source |
 

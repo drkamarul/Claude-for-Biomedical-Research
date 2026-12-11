@@ -19,7 +19,7 @@ also apply; where the two differ, this file wins for this folder only.
 | Time | Block | Slides |
 |---|---|---|
 | 9.15 to 9.22 am | A. How Claude works and where you work | Title, agent harness, models, context, web vs Desktop, Chat vs Cowork vs Code, projects two ways |
-| 9.22 to 9.40 am | B. Your first project in the Code tab | Follow-along steps 1 to 5, including workflow step 1 (see `PLAN.md`) |
+| 9.22 to 9.40 am | B. Your first project | Follow-along steps 1 to 7 (create a Project, add the folder), including workflow step 1 (see `PLAN.md`) |
 | 9.40 to 9.55 am | C. Plugins: connectors and skills | PubMed connector, grill-me skill, workflow steps 2 and 3, 2-minute Claude Science demo by KIM |
 | 9.55 to 10.15 am | D. Best practices and responsible use | Workflow step 4 shown live as the eval example, then prompting, context management, evals, responsible use, references |
 

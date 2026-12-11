@@ -1,6 +1,6 @@
 ---
 title: "Getting Started with Claude for Research"
-subtitle: "Write a brief communication in the Code tab"
+subtitle: "Write a brief communication in a Claude Desktop project"
 author:
   - name: "Prof Dr Kamarul Imran Musa"
     affiliation: "School of Medical Sciences, Universiti Sains Malaysia"
@@ -18,7 +18,7 @@ title-slide-attributes:
 
 :::: {.columns}
 ::: {.column width="55%"}
-- A **research project** running in the **Code** tab of Claude Desktop
+- A **research project** in Claude Desktop, linked to a folder on your laptop
 - A **4-step workflow** you can reuse for your own papers
 - A draft **brief communication** on stroke in Malaysia, checked number by number
 :::
@@ -110,7 +110,7 @@ A good project gives Claude the right context, and nothing more
 [Source: How Claude Code works, code.claude.com]{.src}
 
 ::: {.notes}
-[9.19 am] We will see /context live in step 5.
+[9.19 am] We will see /context live in step 7.
 :::
 
 ## Where you work: web or Desktop, Chat or Code
@@ -142,41 +142,41 @@ The same Claude, plus the **Code** tab, which works in a folder on your laptop.
 [9.20 am] Some of you still see separate Chat and Cowork options: that means the merged view has not reached your account yet. Either way, the Code tab is where it was.
 :::
 
-## A project, two ways
+## A project in Claude Desktop
 
 [Block A]{.kicker}
 
 :::: {.columns}
 ::: {.column width="50%"}
-::: {.box .o}
-[Today: a folder in the Code tab]{.bh}
-Instructions = `CLAUDE.md` · Memory = auto memory · Environment = Local · each session = a thread
+::: {.box .p}
+[What a project holds]{.bh}
+A **name** and goal · **instructions** (`CLAUDE.md` in your folder) · **memory** · a **folder on your computer** · every conversation as a **thread**
 :::
 :::
 ::: {.column width="50%"}
-::: {.box .p}
-[New Projects (beta)]{.bh}
-One conversation; Claude splits the work into parallel threads in the cloud with shared files, repositories and memory
+::: {.box .o}
+[Today]{.bh}
+You create a project called **Stroke Brief Communication** and give it the practice folder. Everything after that happens inside it.
 :::
 :::
 ::::
 
-![](images/shots/12-new-projects.png){.shot fig-alt="Screenshot placeholder for the new Projects view" width="45%"}
+- **Projects** is in beta and rolling out on Pro. No Projects in your sidebar? Use the **Code** tab → **Local** → select the folder
 
 [Source: What are projects, support.claude.com]{.src}
 
 ::: {.notes}
-[9.21 am] KIM shows the new Projects view for 30 seconds only. It is in beta and rolling out on Pro. Today we stay with a local folder, because it works for everyone. 9.22 am: move to block B.
+[9.21 am] Projects (beta) in Claude Desktop: one place for the goal, instructions, memory and a folder on your laptop. Each conversation becomes a thread, and Claude can split work into parallel threads. Fallback for anyone without Projects: Code tab, Local, select claude-workshop-brief; the rest of the steps still work. 9.22 am: move to block B.
 :::
 
-## Your first project in the Code tab {background-color="#45286B" .section-purple}
+## Your first project {background-color="#45286B" .section-purple}
 
 [B]{.num}
 
 9.22 to 9.40 am · follow along on your laptop
 
 ::: {.notes}
-[9.22 am] Everyone opens Claude Desktop now.
+[9.22 am] Everyone opens Claude Desktop now. 18 minutes for 7 steps.
 :::
 
 ## Before step 1: download the practice folder
@@ -195,72 +195,137 @@ Fall behind? Copy the matching file from `checkpoints/` into `output/` and carry
 [9.22 am] Most people should have downloaded it before the workshop (Overview checklist). Keep it outside other project folders, because Claude also reads instruction files in the folders above.
 :::
 
-## Step 1 · Open the folder
+## Step 1 · Create a new project
 
-[Step 1 of 11 · 2 min]{.stepbar}
+[Step 1 of 13 · 2 min]{.stepbar}
 
-- Claude Desktop → **Code** tab → environment **Local** → select `claude-workshop-brief`
-- Check the **model picker** and set the mode to **Manual** (others: **Accept edits**, **Plan**, **Auto**)
+:::: {.columns}
+::: {.column width="58%"}
+- Claude Desktop sidebar → **Projects** → **New project**
+- Name: **Stroke Brief Communication**
+- Leave the other boxes empty → **Create project**
+
+[You should now see]{.see}
+
+![](images/shots/00-new-project.png){.shot-wide fig-alt="Projects page in Claude Desktop with the New project button"}
+:::
+::: {.column width="42%"}
+![](images/shots/00-project-name.png){.shot-tall fig-alt="New project dialog with the name Stroke Brief Communication"}
+:::
+::::
+
+[Source: What are projects, support.claude.com]{.src}
+
+::: {.notes}
+[9.22 am] Everyone does this together. The Context box may suggest your own GitHub repositories; skip it today.
+:::
+
+## Step 2 · Add your folder
+
+[Step 2 of 13 · 2 min]{.stepbar}
+
+:::: {.columns}
+::: {.column width="55%"}
+- Project **settings** (gear icon) → **Environment**
+- **Your computer**: **On** → **Add** → **Add folder** → pick `Documents\claude-workshop-brief`
+- It appears as **Default**: Claude can now use it without asking
+
+[You should now see]{.see}
+
+![](images/shots/00-folder-added.png){.shot-wide fig-alt="claude-workshop-brief listed as the Default folder"}
+:::
+::: {.column width="45%"}
+![](images/shots/00-add-folder.png){.shot-tall fig-alt="Project settings, Environment, Add menu with Add folder"}
+:::
+::::
+
+::: {.notes}
+[9.24 am] Your Add list will show your own recent folders, so pick Add folder at the bottom and browse to Documents. Your laptop must stay on and awake for Claude to reach the folder.
+:::
+
+## Step 3 · Check the folder
+
+[Step 3 of 13 · 1 min]{.stepbar}
+
+:::: {.columns}
+::: {.column width="52%"}
+- Back in the project, check the **model picker** and set the mode to **Manual** (others: **Accept edits**, **Plan**, **Auto**)
 
 ```text
 What folder are we working in? List its files.
 ```
-
+:::
+::: {.column width="48%"}
 [You should now see]{.see}
 
-![](images/shots/01-open-folder.png){.shot fig-alt="Screenshot placeholder: Code tab with the folder open"}
+![](images/shots/01-open-folder.png){.shot-tall fig-alt="Claude listing the files in claude-workshop-brief"}
+:::
+::::
 
-[Source: Claude Desktop, code.claude.com]{.src}
+[Source: Choose a permission mode, code.claude.com]{.src}
 
 ::: {.notes}
-[9.22 am] Manual: "Claude asks before editing files or running commands. You see a diff and can accept or reject each change."
+[9.26 am] Manual: "Claude asks before editing files or running commands. You see a diff and can accept or reject each change."
 :::
 
-## Step 2 · First look
+## Step 4 · First look
 
-[Step 2 of 11 · 2 min]{.stepbar}
+[Step 4 of 13 · 2 min]{.stepbar}
 
+:::: {.columns}
+::: {.column width="52%"}
 ```text
 Read CLAUDE.md and README.md and tell me in five bullets what this
 project does and what the four steps are.
 ```
 
+- Claude may answer in a **thread**: open it from the **Threads** panel
 - Approve each file read when Claude asks: this is the **agentic loop** and the **permission prompt**
-
+:::
+::: {.column width="48%"}
 [You should now see]{.see}
 
-![](images/shots/02-first-look.png){.shot fig-alt="Screenshot placeholder: five bullets and a permission prompt"}
+![](images/shots/02-first-look.png){.shot-tall fig-alt="Threads panel with five bullets about the project"}
+:::
+::::
 
 ::: {.notes}
-[9.24 am] Point at each prompt as it appears. Gather context, act, verify.
+[9.27 am] Point at each prompt as it appears. Gather context, act, verify.
 :::
 
-## Step 3 · Instructions and memory
+## Step 5 · Instructions and memory
 
-[Step 3 of 11 · 3 min]{.stepbar}
+[Step 5 of 13 · 2 min]{.stepbar}
 
-- Open the **Environment** card: **Instructions** shows `CLAUDE.md`, which imports `AGENTS.md`
+:::: {.columns}
+::: {.column width="52%"}
+- Claude reads `CLAUDE.md` in your folder (it imports `AGENTS.md`): these are the project's **instructions**
 
 ```text
 Remember that I write for Malaysian public health journals.
 ```
 
-- Look under **Memory**: Claude saved the note for every future session
-
+- Project **settings** → **Memory**: Claude saved the note in `MEMORY.md` for every future thread
+:::
+::: {.column width="48%"}
 [You should now see]{.see}
 
-![](images/shots/03-environment-card.png){.shot fig-alt="Screenshot placeholder: Environment card with Instructions and Memory"}
+![](images/shots/03-environment-card.png){.shot-tall fig-alt="Project settings, Memory, showing the saved note"}
+:::
+::::
 
 [Source: Claude Desktop; How Claude remembers your project, code.claude.com]{.src}
 
 ::: {.notes}
-[9.26 am] In an empty folder, Draft for me under Instructions suggests a CLAUDE.md from the files. Ours already has one. Instructions are yours; memory is what Claude learns. Cut this step if time is short.
+[9.29 am] Instructions are yours; memory is what Claude learns. Cut this step if time is short.
 :::
 
-## Step 4 · Workflow step 1: scope and facts
+## Step 6 · Workflow step 1: scope and facts
 
-[Step 4 of 11 · 6 min]{.stepbar}
+[Step 6 of 13 · 6 min]{.stepbar}
 
+:::: {.columns}
+::: {.column width="52%"}
 ```text
 /step1-facts
 ```
@@ -268,19 +333,24 @@ Remember that I write for Malaysian public health journals.
 - Type `/` and pick the command: a **skill** stored in this project
 - Approve the write, then open `output/01_facts.md`
 - Find one number in `data/gbd2023_stroke_malaysia_trend.csv` yourself
-
+:::
+::: {.column width="48%"}
 [You should now see]{.see}
 
-![](images/shots/04-step1-facts.png){.shot fig-alt="Screenshot placeholder: the fact sheet open"}
+![](images/shots/04-step1-facts.png){.shot-tall fig-alt="output/01_facts.md open"}
+:::
+::::
 
 ::: {.notes}
-[9.29 am] Every number has a source and a 95% uncertainty interval. Claude is told not to calculate new numbers. Fallback: checkpoints/01_facts.md.
+[9.31 am] Every number has a source and a 95% uncertainty interval. Claude is told not to calculate new numbers. Fallback: checkpoints/01_facts.md.
 :::
 
-## Step 5 · Context and usage
+## Step 7 · Context and usage
 
-[Step 5 of 11 · 3 min]{.stepbar}
+[Step 7 of 13 · 3 min]{.stepbar}
 
+:::: {.columns}
+::: {.column width="52%"}
 ```text
 /context
 ```
@@ -288,13 +358,16 @@ Remember that I write for Malaysian public health journals.
 - See what fills the context window: instructions, memory, skills, files
 - The **usage ring** under the prompt box shows your plan usage
 - Where the data came from: the **IHME GBD** connector (KIM shows it once)
-
+:::
+::: {.column width="48%"}
 [You should now see]{.see}
 
-![](images/shots/05-context-usage.png){.shot fig-alt="Screenshot placeholder: context breakdown and usage ring"}
+![](images/shots/05-context-usage.png){.shot-tall fig-alt="Plan usage limits"}
+:::
+::::
 
 ::: {.notes}
-[9.35 am] Show the IHME GBD connector pulling one number, to show where data/ came from. Then 2 minutes for stragglers. 9.40 am: block C.
+[9.37 am] Show the IHME GBD connector pulling one number, to show where data/ came from. Then 2 minutes for stragglers. 9.40 am: block C.
 :::
 
 ## Plugins: connectors and skills {background-color="#45286B" .section-purple}
@@ -326,29 +399,33 @@ A `SKILL.md` file of instructions that Claude loads when relevant, or that you c
 :::
 ::::
 
-- A **plugin** packages skills, connectors and subagents; install it from the **+** menu, no terminal
+- Connectors come from the **+** menu; a skill can be installed by **asking Claude**, no terminal
 
 [Sources: Skills; Claude Desktop, code.claude.com]{.src}
 
 ::: {.notes}
-[9.40 am] One minute only, then straight into step 6.
+[9.40 am] One minute only, then straight into step 8.
 :::
 
-## Step 6 · Connect PubMed
+## Step 8 · Connect PubMed
 
-[Step 6 of 11 · 2 min]{.stepbar}
+[Step 8 of 13 · 2 min]{.stepbar}
 
-- Click **+** next to the prompt box → **Add connectors**
-- Find **PubMed** → **Connect**
-- Or: **Connectors** → **Browse connectors**
+:::: {.columns}
+::: {.column width="52%"}
+- Click **+** next to the prompt box → **Connectors** → **Browse connectors**
+- Find **PubMed** → **Connect**; it then shows in the list with its switch on
 
 ```text
 Use PubMed to check that PMID 34211825 exists, and give its title.
 ```
-
+:::
+::: {.column width="48%"}
 [You should now see]{.see}
 
-![](images/shots/06-add-connectors.png){.shot fig-alt="Screenshot placeholder: Add connectors with PubMed"}
+![](images/shots/06-add-connectors.png){.shot-tall fig-alt="Plus menu, Connectors list with PubMed switched on"}
+:::
+::::
 
 [Source: Claude Desktop, code.claude.com]{.src}
 
@@ -356,10 +433,12 @@ Use PubMed to check that PMID 34211825 exists, and give its title.
 [9.41 am] If the Wi-Fi struggles, people copy checkpoints/02_references.md and watch.
 :::
 
-## Step 7 · Workflow step 2: evidence and references
+## Step 9 · Workflow step 2: evidence and references
 
-[Step 7 of 11 · 4 min]{.stepbar}
+[Step 9 of 13 · 4 min]{.stepbar}
 
+:::: {.columns}
+::: {.column width="52%"}
 ```text
 /step2-references
 ```
@@ -367,42 +446,58 @@ Use PubMed to check that PMID 34211825 exists, and give its title.
 - Claude finds up to 8 papers in PubMed and checks each PMID
 - Each row is **VERIFIED**, **NOT FOUND** or **RETRACTED**
 - Open one DOI yourself: does it match?
-
+:::
+::: {.column width="48%"}
 [You should now see]{.see}
 
-![](images/shots/07-step2-references.png){.shot fig-alt="Screenshot placeholder: references table"}
+![](images/shots/07-step2-references.png){.shot-tall fig-alt="output/02_references.md references table"}
+:::
+::::
 
 ::: {.notes}
 [9.43 am] This is where the model paper's authors had trouble, so we check before drafting and again in step 4. Fallback: checkpoints/02_references.md.
 :::
 
-## Step 8 · Install and use grill-me
+## Step 10 · Install grill-me by asking Claude
 
-[Step 8 of 11 · 4 min]{.stepbar}
+[Step 10 of 13 · 4 min]{.stepbar}
 
-- **+** → **Add plugins** → search **mattpocock-skills** → install
+:::: {.columns}
+::: {.column width="52%"}
+- No menus: just ask Claude to install a skill from GitHub
+
+```text
+Install the grill-me skill from
+https://github.com/mattpocock/skills/tree/main/skills/productivity/grill-me
+and any skill it calls.
+```
+
+- Approve the file writes, then use it:
 
 ```text
 /grill-me Before I draft, question me on the key message and the
 readers of this brief.
 ```
-
-- Answer one round of questions
-
+:::
+::: {.column width="48%"}
 [You should now see]{.see}
 
-![](images/shots/08-add-plugins.png){.shot fig-alt="Screenshot placeholder: Add plugins with mattpocock-skills"}
+![](images/shots/08-install-grill-me.png){.shot-tall fig-alt="Prompt asking Claude to install grill-me from GitHub and Claude's reply"}
+:::
+::::
 
-[Source: mattpocock/skills on GitHub; Claude Desktop, code.claude.com]{.src}
+[Source: mattpocock/skills on GitHub; Skills, code.claude.com]{.src}
 
 ::: {.notes}
-[9.47 am] Tell people to ignore the plugin's other skills and its setup command. grill-me's SKILL.md only calls a second skill, grilling, so we install the plugin, which brings both. It runs only when you type /grill-me. If the plugin browser fails, use the plugin-fallback zip.
+[9.47 am] grill-me's SKILL.md only says "call the grilling skill", so Claude must also fetch grilling; that is why the prompt says "and any skill it calls". Claude saves both as skills; you see a permission prompt for each file. In KIM's screenshot Claude says it is already installed, because KIM has it; participants will see Claude download and save the files. Answer one round of questions, then move on.
 :::
 
-## Step 9 · Workflow step 3: draft
+## Step 11 · Workflow step 3: draft
 
-[Step 9 of 11 · 3 min]{.stepbar}
+[Step 11 of 13 · 3 min]{.stepbar}
 
+:::: {.columns}
+::: {.column width="52%"}
 - Switch the mode to **Auto**: Claude works without routine prompts, with background safety checks
 
 ```text
@@ -410,10 +505,13 @@ readers of this brief.
 ```
 
 - Click `output/03_figure.svg` to open it in the **Browser** pane
-
+:::
+::: {.column width="48%"}
 [You should now see]{.see}
 
-![](images/shots/09-step3-draft.png){.shot fig-alt="Screenshot placeholder: Auto mode and the figure in the Browser pane"}
+![](images/shots/09-step3-draft.png){.shot-tall fig-alt="Stroke trend figure from the draft"}
+:::
+::::
 
 [Source: Choose a permission mode; Claude Desktop, code.claude.com]{.src}
 
@@ -421,16 +519,21 @@ readers of this brief.
 [9.50 am] Drafting takes a few minutes; move to Claude Science while it runs. Fallback: checkpoints/03_draft.md and 03_figure.svg. Bypass permissions stays off: it is for isolated containers only.
 :::
 
-## Step 10 · Claude Science (KIM shows)
+## Step 12 · Claude Science (KIM shows)
 
-[Step 10 of 11 · 2 min]{.stepbar}
+[Step 12 of 13 · 2 min]{.stepbar}
 
+:::: {.columns}
+::: {.column width="52%"}
 - Adds research tools to Claude: data analysis, figures, literature, scientific databases
-- Turn it on at **claude.ai/science** → **Turn on Claude Science** (Pro and above, beta)
+- Open **Science** in the sidebar (or **claude.ai/science**) and turn it on (Pro and above, beta)
 - Used **in chat**, the one exception to Code-tab-only today
 - A research tool, **not for clinical or diagnostic use**
-
-![](images/shots/10-claude-science.png){.shot fig-alt="Screenshot placeholder: claude.ai/science"}
+:::
+::: {.column width="48%"}
+![](images/shots/10-claude-science.png){.shot-tall fig-alt="Claude Science page in the Claude Desktop sidebar"}
+:::
+::::
 
 [Source: Claude Science in Claude, claude.com/docs]{.src}
 
@@ -448,18 +551,23 @@ readers of this brief.
 [9.55 am] Straight into step 11.
 :::
 
-## Step 11 · Workflow step 4: verify and review
+## Step 13 · Workflow step 4: verify and review
 
-[Step 11 of 11 · 5 min · KIM shows]{.stepbar}
+[Step 13 of 13 · 5 min · KIM shows]{.stepbar}
 
-- **+ New** session in the same folder: a fresh thread that knows the project only through files
+:::: {.columns}
+::: {.column width="52%"}
+- **+ New** thread in the same project: a fresh thread that knows the project only through files
 ```text
 /step4-review
 ```
 - Checks every number and reference; runs two **reviewer subagents**; grades against `EVALUATION.md`; writes a **correction log**
 - It does not edit the draft. **You decide** what to fix
-
-![](images/shots/11-step4-review.png){.shot fig-alt="Screenshot placeholder: the review with its correction log" width="60%"}
+:::
+::: {.column width="48%"}
+![](images/shots/11-step4-review.png){.shot-tall fig-alt="step4-review task list in progress"}
+:::
+::::
 
 ::: {.notes}
 [9.55 am] The new session is the model paper's temporal separation. Follow along if your draft is ready, or open checkpoints/04_review.md. In the sample: 0 number mismatches, 7 references verified, 2 criteria fail, 8 corrections proposed.
