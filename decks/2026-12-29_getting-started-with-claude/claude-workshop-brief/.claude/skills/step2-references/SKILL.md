@@ -12,7 +12,7 @@ this step checks each one *before* drafting.
 
 ## Do this
 
-1. Read `output/01_facts.md`.
+1. Read `output/01_facts.md`, step 2 of `WORKFLOW.md` and the step 2 criteria in `EVALUATION.md`.
 2. Use the PubMed connector to find no more than 8 papers that the brief needs:
    - the GBD 2023 papers that the estimates come from (causes of death; diseases, injuries and risk
      factors);
@@ -28,4 +28,5 @@ this step checks each one *before* drafting.
    - **RETRACTED:** PubMed shows a retraction notice. Do not use it.
 4. Add the IHME data source citation (GBD 2023, from `data/README.md`) as the last row, marked
    VERIFIED-SOURCE.
-5. Stop and wait for me to check the table. I will open at least one DOI myself.
+5. Check the table against the step 2 criteria in `EVALUATION.md`.
+6. Stop and wait for me to check the table. I will open at least one DOI myself.

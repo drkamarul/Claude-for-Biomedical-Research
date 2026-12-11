@@ -39,7 +39,8 @@ Participants follow a 4-step workflow, adapted from a model paper, to write a br
     Green, Sampson and Finlay, *Br J Dermatol* 2026;195:910-919 (doi:10.1093/bjd/ljag260) and its File S2.
 11. No cost data. Impact on the community and the economy is shown through DALYs, YLLs, YLDs and
     DALYs at ages 15 to 49 and 50 to 69.
-12. One download, `claude-workshop-brief.zip`: `CLAUDE.md`, four slash-command skills, two reviewer
+12. One download, `claude-workshop-brief.zip`: `AGENTS.md`, `CLAUDE.md` (imports `AGENTS.md`), `WORKFLOW.md`,
+    `EVALUATION.md`, four slash-command skills, two reviewer
     subagents, a pre-saved GBD 2023 extract, checkpoints, the model paper and File S2. KIM shows the
     IHME GBD connector once. No R, no `analysis.R`, no `demo/`.
 13. Generic brief format (title, about 150-word abstract, about 1,000 words, 1 table, 1 figure, no more
@@ -55,8 +56,10 @@ Participants follow a 4-step workflow, adapted from a model paper, to write a br
 | 3. Draft | `/step3-draft` | 4 to 5: style sheet, hedging rules | Overstated claims |
 | 4. Verify and review | `/step4-review` | 6 to 12: verification gate, review agents, correction log, second session | Errors that survive drafting |
 
-Folder: `website/materials/getting-started/claude-workshop-brief/`. Anyone who falls behind copies the
-matching file from `checkpoints/` into `output/`.
+Source: `claude-workshop-brief/` in this deck folder; download: `website/materials/getting-started/claude-workshop-brief.zip`
+(rebuilt whenever the folder changes). KIM demos from an extracted copy outside the repository, exactly as
+participants do, so the deck's own `CLAUDE.md` never loads. Anyone who falls behind copies the matching file
+from `checkpoints/` into `output/`.
 
 ## A. How Claude works and where you work (7 min, 7 slides)
 

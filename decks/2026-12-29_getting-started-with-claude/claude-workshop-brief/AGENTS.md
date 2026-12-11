@@ -1,29 +1,29 @@
-# CLAUDE.md: brief communication workflow
+# AGENTS.md: brief communication on stroke in Malaysia
 
-This folder is a practice project from the USM workshop "Claude for Biomedical Research"
-(29 December 2026). We write a short journal article, a **brief communication**, in four steps.
+Instructions for any AI assistant (Claude, or another tool) working in this folder. This folder is a
+practice project from the USM workshop "Claude for Biomedical Research" (29 December 2026). We write a
+short journal article, a **brief communication**, in four steps.
 
 - **Topic:** The trend of stroke incidence and burden in Malaysia, based on GBD 2023 estimates.
 - **Content:** incidence and burden of stroke, the trends of both from 1990 to 2023, and the impact
   of stroke on the community and the economy, shown through DALYs (healthy years lost), including
   DALYs at working age. Do not estimate or discuss money costs.
+- **How we work:** `WORKFLOW.md` describes the four steps. `EVALUATION.md` says what a good output
+  looks like at each step. Read the matching section of each before you start a step.
 - **Model paper:** Green, Sampson and Finlay, *Br J Dermatol* 2026;195:910-919
   (doi:10.1093/bjd/ljag260), in `model-paper/`. Its File S2 describes the 12-phase protocol that this
   4-step workflow shortens.
 
-## The four steps
+## Files
 
-Run them in order. Each step reads the files from the step before and writes one file to `output/`.
-Stop after each step and wait for me to check the file.
+| Step | Reads | Writes |
+|---|---|---|
+| 1. Scope and facts | `data/` | `output/01_facts.md` |
+| 2. Evidence and references | `output/01_facts.md` | `output/02_references.md` |
+| 3. Draft | `output/01_facts.md`, `output/02_references.md` | `output/03_draft.md`, `output/03_figure.svg` |
+| 4. Verify and review | all of the above, `EVALUATION.md` | `output/04_review.md` |
 
-| Step | Command | Reads | Writes |
-|---|---|---|---|
-| 1. Scope and facts | `/step1-facts` | `data/` | `output/01_facts.md` |
-| 2. Evidence and references | `/step2-references` | `output/01_facts.md` | `output/02_references.md` |
-| 3. Draft | `/step3-draft` | `output/01_facts.md`, `output/02_references.md` | `output/03_draft.md`, `output/03_figure.svg` |
-| 4. Verify and review | `/step4-review` | all of the above | `output/04_review.md` |
-
-If a step falls behind, copy the matching file from `checkpoints/` into `output/` and carry on.
+Stop after each step and wait for the human to check the file. Ready-made outputs are in `checkpoints/`.
 
 ## Rules (always follow)
 

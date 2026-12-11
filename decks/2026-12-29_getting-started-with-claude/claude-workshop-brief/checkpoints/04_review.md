@@ -1,6 +1,6 @@
 # Step 4: Verify and review
 
-*Checkpoint file. Made with `/step4-review` in a new session, without the drafting session's
+*Checkpoint file. Made with `/step4-review` in a new session, graded against `EVALUATION.md`, without the drafting session's
 context. The draft was not edited. The human decides which corrections to apply.*
 
 ## 1. Number check
@@ -73,7 +73,24 @@ new number was calculated.
 4. Working-age rates are crude rates within the band; the Methods say so, but the Results should too.
 5. Reference [3] is from GBD 2021; say "an earlier GBD round" so readers do not mix rounds (C3).
 
-## 4. Correction log
+## 4. Evaluation against EVALUATION.md
+
+| Criterion | Grade | Evidence for a FAIL |
+|---|---|---|
+| 1.1 to 1.5 | PASS | |
+| 1.6 | HUMAN | |
+| 2.1 to 2.4 | PASS | |
+| 2.5 | HUMAN | |
+| 3.1 | FAIL | 1990 DALY ASR has no UI (C2) |
+| 3.2, 3.3 | PASS | Abstract 154 words; main text 908 words; 1 table; 1 figure; 7 references |
+| 3.4, 3.5 | PASS | |
+| 3.6 | FAIL | "Changed little after 2015" has no published change or UI behind it (C5); the abstract turns a population rate into an individual risk (C6) |
+| 3.7, 3.8 | PASS | |
+| 3.9 | HUMAN | |
+
+**Result:** 2 of the 17 criteria that an exact check or AI can grade FAIL; both are in the correction log, with the other review findings.
+
+## 5. Correction log
 
 | No. | Issue | Where | Proposed fix | Status |
 |---|---|---|---|---|

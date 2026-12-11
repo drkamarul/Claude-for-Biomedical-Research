@@ -12,6 +12,8 @@ paper did with its second session, so the reviewer does not share the drafting s
 
 ## Do this
 
+Read `AGENTS.md`, step 4 of `WORKFLOW.md` and all of `EVALUATION.md` first.
+
 1. **Number check.** List every number in `output/03_draft.md` and `output/03_figure.svg`. Mark each
    one MATCH or MISMATCH against `output/01_facts.md` and `data/`.
 2. **Reference check.** For each citation in the draft, confirm it is VERIFIED in
@@ -19,8 +21,10 @@ paper did with its second session, so the reviewer does not share the drafting s
    each SUPPORTED, NOT SUPPORTED or CANNOT TELL.
 3. **Independent review.** Run the `clinical-reviewer` and `methods-reviewer` subagents on
    `output/03_draft.md`. Each returns no more than 5 numbered comments.
-4. **Write `output/04_review.md`** with four sections: the number check table, the reference check
-   table, the reviewer comments, and a **correction log**. Each row of the log gives the issue,
-   where it is, the proposed fix, and status (PROPOSED).
-5. Do **not** edit the draft. Stop and ask me which corrections to apply. The human makes the
+4. **Evaluation.** Grade every criterion for steps 1 to 3 in `EVALUATION.md` as PASS or FAIL, with
+   one line of evidence for each FAIL. Skip criteria checked by a human; list them as HUMAN.
+5. **Write `output/04_review.md`** with five sections: the number check table, the reference check
+   table, the reviewer comments, the evaluation table, and a **correction log**. Each row of the log
+   gives the issue, where it is, the proposed fix, and status (PROPOSED).
+6. Do **not** edit the draft. Stop and ask me which corrections to apply. The human makes the
    final check, as the model paper's authors did.

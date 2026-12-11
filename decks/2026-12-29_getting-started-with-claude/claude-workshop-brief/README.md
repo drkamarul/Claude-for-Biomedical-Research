@@ -9,6 +9,7 @@ based on GBD 2023 estimates**, in four steps, using the Code tab in Claude Deskt
 
 1. Download `claude-workshop-brief.zip` from the Materials section of the workshop website and unzip it somewhere easy to find.
 2. Open Claude Desktop, choose the **Code** tab, set the environment to **Local**, and select this folder.
+   Keep it outside any other project folder, so Claude reads only this folder's instructions.
 3. Set the permission mode to **Manual**.
 
 ## The four steps
@@ -26,11 +27,14 @@ If you fall behind, copy the matching file from `checkpoints/` into `output/` an
 
 | Path | What it is |
 |---|---|
-| `CLAUDE.md` | The project instructions Claude reads every session: rules, style sheet and format |
+| `AGENTS.md` | The project rules, style sheet and brief format, for any AI tool |
+| `CLAUDE.md` | What Claude Code reads every session: imports `AGENTS.md` and adds notes on the commands |
+| `WORKFLOW.md` | The plan: what each of the four steps means and does |
+| `EVALUATION.md` | What a good output looks like at each step; step 4 grades against it |
 | `.claude/skills/` | The four steps, as slash commands |
 | `.claude/agents/` | Two reviewer subagents used in step 4 |
 | `data/` | GBD 2023 estimates for stroke in Malaysia (published, aggregated data) |
-| `model-paper/` | The paper this workflow is based on, and how its protocol maps to our four steps |
+| `model-paper/` | The paper this workflow is based on, and its methodology file (File S2) |
 | `checkpoints/` | Ready-made outputs for each step |
 | `output/` | Where your outputs go |
 

@@ -39,7 +39,9 @@ Keep these timings. If content does not fit, cut slides, not minutes.
 - Claude for Life Sciences is folded into the plugins and Claude Science slides. No Pro-benefits slide.
   Keep one responsible-use slide.
 - Follow-along material: the 4-step brief communication workflow in
-  `website/materials/getting-started/claude-workshop-brief/` (download: `claude-workshop-brief.zip` next to it).
+  `claude-workshop-brief/` in this folder. Participants download it as
+  `website/materials/getting-started/claude-workshop-brief.zip`; rebuild the zip whenever the folder changes.
+  KIM demos from an extracted copy of the zip outside this folder, so this folder's `CLAUDE.md` does not load.
   Topic: the trend of stroke incidence and burden in Malaysia, based on GBD 2023 estimates. Adapted from
   Green, Sampson and Finlay, *Br J Dermatol* 2026 (doi:10.1093/bjd/ljag260) and its File S2. No cost data;
   impact on the community and the economy is shown through DALYs. Participants install no R or Python.
