@@ -1,7 +1,7 @@
 # Plan: Getting Started with Claude for Research
 
 As of 11 December 2026. Markdown copy of the plan doc (https://claude.ai/artifact/6W2TykruRRr7wWpw2LAK2D).
-Status: the follow-along workflow is built; the deck is not built until KIM says go.
+Status: workflow built; deck first draft built 11 December 2026 (`getting-started.qmd`, PDF in `_output/`). Screenshots are placeholders until KIM takes them (`shot-list.md`).
 
 ## Summary
 

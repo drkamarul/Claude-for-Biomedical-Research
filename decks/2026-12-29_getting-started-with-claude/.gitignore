@@ -1,0 +1,4 @@
+_output/*
+!_output/getting-started.pdf
+.quarto/
+*_files/

@@ -9,8 +9,8 @@
 - `claude-workshop-brief/` is the participants' folder, with its own `AGENTS.md` and `CLAUDE.md` for the
   brief. Do not apply its rules to the deck. After changing it, rebuild
   `website/materials/getting-started/claude-workshop-brief.zip`.
-- Do not start building until KIM has said go in the project thread. Until then, only edit
-  `PLAN.md`, `AGENTS.md` or this file when asked.
+- KIM said go on 11 December 2026. Render with `quarto render getting-started.qmd`; the PDF in `_output/`
+  is committed, the HTML build is not.
 - Use the `quarto` skill for the deck, with KIM's `usm-academic.scss` theme.
 - Before writing any slide that states a fact about Claude, search Anthropic's own sites, open the page,
   and cite it on the slide and in the pull request description.
