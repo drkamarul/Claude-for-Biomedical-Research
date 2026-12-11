@@ -1,0 +1,16 @@
+measure,age_group,metric,value,lower,upper,note
+prevalence,all ages,count,486673,467442,505893,people living with stroke in 2023
+prevalence,age-standardised,rate_per_100k,1450.2,1392.9,1508.9,
+incidence,all ages,count,54006,49587,59496,new strokes in 2023
+deaths,all ages,count,22782,19315,26773,
+deaths,all ages,percent_of_all_deaths,11.9,10.0,13.9,stroke share of all deaths in Malaysia
+dalys,all ages,count,592788,512051,682223,
+dalys,all ages,percent_of_all_dalys,7.0,6.1,8.1,stroke share of all DALYs in Malaysia
+ylls,all ages,count,500497,426230,580748,years of life lost to early death
+ylls,age-standardised,rate_per_100k,1572.9,1344.0,1828.4,
+ylds,all ages,count,92291,65928,116253,years lived with disability
+ylds,age-standardised,rate_per_100k,277.7,199.3,350.2,
+dalys,15-49 years,count,116651,98760,133781,working-age burden
+dalys,15-49 years,rate_per_100k_in_band,607.1,514.0,696.3,crude rate within age band
+dalys,50-69 years,count,256989,218333,298969,working-age burden
+dalys,50-69 years,rate_per_100k_in_band,4584.6,3895.0,5333.5,crude rate within age band

@@ -18,10 +18,10 @@ also apply; where the two differ, this file wins for this folder only.
 
 | Time | Block | Slides |
 |---|---|---|
-| 9.15 to 9.23 am | A. How Claude works and where you work | Title, agent harness, models, context, web vs Desktop, Chat vs Cowork vs Code, projects two ways |
-| 9.23 to 9.45 am | B. Your first project in the Code tab | One slide per follow-along step (see `PLAN.md`) |
-| 9.45 to 9.50 am | C. Claude Science | What it is; turn it on at claude.ai/science and ask one question in chat |
-| 9.50 to 10.15 am | D. Best practices and responsible use | Prompting, context management, evals, responsible use, references |
+| 9.15 to 9.22 am | A. How Claude works and where you work | Title, agent harness, models, context, web vs Desktop, Chat vs Cowork vs Code, projects two ways |
+| 9.22 to 9.40 am | B. Your first project in the Code tab | Follow-along steps 1 to 5, including workflow step 1 (see `PLAN.md`) |
+| 9.40 to 9.55 am | C. Plugins: connectors and skills | PubMed connector, grill-me skill, workflow steps 2 and 3, 2-minute Claude Science demo by KIM |
+| 9.55 to 10.15 am | D. Best practices and responsible use | Workflow step 4 shown live as the eval example, then prompting, context management, evals, responsible use, references |
 
 Keep these timings. If content does not fit, cut slides, not minutes.
 
@@ -30,15 +30,20 @@ Keep these timings. If content does not fit, cut slides, not minutes.
 - A "project" in the Code tab is a local folder: instructions are `CLAUDE.md`, memory is auto memory
   (both on the session's Environment card), the environment is Local, and each session is a thread.
   The new cloud Projects (beta) get one slide only, shown by KIM.
-- Permission mode: start in **Manual**, switch to **Auto** after step 6. Mention Accept edits and Plan.
+- Permission mode: start in **Manual**, switch to **Auto** at follow-along step 9, just before `/step3-draft`.
+  Mention Accept edits and Plan.
   Bypass permissions stays off.
 - Chat vs Cowork vs Code is one slide that shows both the separate tabs and the merged "one Claude" view.
-- Claude Science is the one exception to "Code tab only": it is used in chat, and the slide says so.
+- Claude Science is the one exception to "Code tab only": KIM shows it in a 2-minute demo inside block C.
 - Evals are explained with examples (data analysis, checking references). There is no eval exercise.
 - Claude for Life Sciences is folded into the plugins and Claude Science slides. No Pro-benefits slide.
   Keep one responsible-use slide.
-- Follow-along data: `claude-workshop-data/` at the repository root (synthetic, about 200 rows,
-  12 variables, 3 planted problems). Participants install no R or Python; KIM runs R on his own laptop.
+- Follow-along material: the 4-step brief communication workflow in
+  `website/materials/getting-started/claude-workshop-brief/` (download: `claude-workshop-brief.zip` next to it).
+  Topic: the trend of stroke incidence and burden in Malaysia, based on GBD 2023 estimates. Adapted from
+  Green, Sampson and Finlay, *Br J Dermatol* 2026 (doi:10.1093/bjd/ljag260) and its File S2. No cost data;
+  impact on the community and the economy is shown through DALYs. Participants install no R or Python.
+- Eval examples come from workflow steps 2 (reference check) and 4 (number check, reviewer subagents).
 - No Webex link anywhere in the deck.
 
 ## Facts about Claude
@@ -67,7 +72,8 @@ Keep these timings. If content does not fit, cut slides, not minutes.
 ## Privacy
 
 This repository is public. Never add participant names, registration lists, real patient data
-(even de-identified), unpublished results or credentials. All data must be simulated.
+(even de-identified), unpublished results or credentials. Data must be simulated or published aggregated
+estimates with their source, such as GBD.
 
 ## Checks before you commit
 
