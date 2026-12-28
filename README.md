@@ -8,3 +8,14 @@ hands-on workshop, 29 December 2026, School of Medical Sciences (PPSP), Universi
 - `AGENTS.md`, `CLAUDE.md`: instructions for AI agents working on this repository.
 
 Register: https://tinyurl.com/claude-ppsp
+
+## Session materials
+
+| Session | Speaker | Materials |
+|---|---|---|
+| Workshop overview | Prof Dr Kamarul Imran Musa | [Slides](https://drive.google.com/file/d/1ID-YlbQgMNPvdkLmwYsZT7bF8F0WUHo6/view?usp=sharing) · deck source in `decks/2026-12-29_workshop-overview/` |
+| Getting started with Claude for research | Prof Dr Kamarul Imran Musa | [Slides](https://drive.google.com/file/d/1ID-YlbQgMNPvdkLmwYsZT7bF8F0WUHo6/view?usp=sharing) · [Practice folder](website/materials/getting-started/claude-workshop-brief.zip) · deck source in `decks/2026-12-29_getting-started-with-claude/` |
+| Predicting biomedical outcomes with Claude | Dr Tengku Ahmad Damitri Al-Astani | Coming soon |
+| Modelling complex biomedical data with Claude | Assoc Prof Dr Wong Kah Keng | Coming soon |
+| Making sense of statistical models with Claude | Dr Wan Nor Arifin Wan Mansor | [Slides](https://wnarifin.github.io/workshop/stats_claude2026_ppsp/slides.html) · [Draft report (PDF)](https://wnarifin.github.io/workshop/stats_claude2026_ppsp/draft_report_MJMS.pdf) · [Practice files (zip)](https://wnarifin.github.io/workshop/stats_claude2026_ppsp/share.zip) |
+| Building digital health solutions with Claude | Dr Afiq Izzudin A. Rahim | [Slides](https://docs.google.com/presentation/d/17MdVLkw-P1cAB_DHcUV9UO2tSaXVWdkE/edit?usp=sharing&rtpof=true&sd=true) |

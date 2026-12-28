@@ -185,7 +185,7 @@ footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24
 
 <section class="band alt" id="materials"><div class="in">
  <h2>Session materials</h2>
- <p class="mut">Slides, datasets and code for each session will be added here as speakers share them. Everything is also kept in the <a href="https://github.com/drkamarul/Claude-for-Biomedical-Research">GitHub repository</a>.</p>
+ <p class="mut">Slides, datasets and code for each session, as speakers share them. Some are hosted by the speakers themselves; the rest are kept in the <a href="https://github.com/drkamarul/Claude-for-Biomedical-Research">GitHub repository</a>.</p>
  <div class="mats" id="mats" style="margin-top:18px"></div>
 </div></section>
 
@@ -234,12 +234,12 @@ const S=[
 ];
 /* Materials: add a link object {l:"Slides",u:"materials/..."} to a session's files array when it is ready. */
 const M=[
- {s:"Workshop overview",w:"Prof Dr Kamarul Imran Musa",files:[]},
- {s:"Getting started with Claude for research",w:"Prof Dr Kamarul Imran Musa",files:[{l:"Practice folder (zip)",u:"materials/getting-started/claude-workshop-brief.zip"}]},
+ {s:"Workshop overview",w:"Prof Dr Kamarul Imran Musa",files:[{l:"Slides",u:"https://drive.google.com/file/d/1ID-YlbQgMNPvdkLmwYsZT7bF8F0WUHo6/view?usp=sharing"}]},
+ {s:"Getting started with Claude for research",w:"Prof Dr Kamarul Imran Musa",files:[{l:"Slides",u:"https://drive.google.com/file/d/1ID-YlbQgMNPvdkLmwYsZT7bF8F0WUHo6/view?usp=sharing"},{l:"Practice folder (zip)",u:"materials/getting-started/claude-workshop-brief.zip"}]},
  {s:"Predicting biomedical outcomes with Claude",w:"Dr Tengku Ahmad Damitri Al-Astani",files:[]},
  {s:"Modelling complex biomedical data with Claude",w:"Assoc Prof Dr Wong Kah Keng",files:[]},
- {s:"Making sense of statistical models with Claude",w:"Dr Wan Nor Arifin Wan Mansor",files:[]},
- {s:"Building digital health solutions with Claude",w:"Dr Afiq Izzudin A. Rahim",files:[]}
+ {s:"Making sense of statistical models with Claude",w:"Dr Wan Nor Arifin Wan Mansor",files:[{l:"Slides",u:"https://wnarifin.github.io/workshop/stats_claude2026_ppsp/slides.html"},{l:"Draft report (PDF)",u:"https://wnarifin.github.io/workshop/stats_claude2026_ppsp/draft_report_MJMS.pdf"},{l:"Practice files (zip)",u:"https://wnarifin.github.io/workshop/stats_claude2026_ppsp/share.zip"}]},
+ {s:"Building digital health solutions with Claude",w:"Dr Afiq Izzudin A. Rahim",files:[{l:"Slides",u:"https://docs.google.com/presentation/d/17MdVLkw-P1cAB_DHcUV9UO2tSaXVWdkE/edit?usp=sharing&rtpof=true&sd=true"}]}
 ];
 document.getElementById("prog").innerHTML=P.map(p=>p.br?`<tr class="br"><td>${p.t}</td><td colspan="2">${p.s}</td></tr>`:`<tr><td>${p.t}</td><td><div class="s">${p.s}</div><div class="mut">${p.w}</div></td><td>${p.o.length?`<ul style="margin:0">${p.o.map(x=>`<li>${x}</li>`).join("")}</ul>`:""}</td></tr>`).join("");
 document.getElementById("sp").innerHTML=S.map(s=>`<figure><img src="assets/img/${s.f}.jpg" alt="Photo of ${s.n}" width="165" height="216" loading="lazy"><figcaption><span class="r">${s.r}</span><div class="n">${s.n}</div><div class="t">${s.t}</div></figcaption></figure>`).join("");
