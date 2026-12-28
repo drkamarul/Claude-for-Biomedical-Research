@@ -14,7 +14,7 @@ Register: https://tinyurl.com/claude-ppsp
 | Session | Speaker | Materials |
 |---|---|---|
 | Workshop overview | Prof Dr Kamarul Imran Musa | Deck source in `decks/2026-12-29_workshop-overview/` |
-| Getting started with Claude for research | Prof Dr Kamarul Imran Musa | [Slides](https://drive.google.com/file/d/1ID-YlbQgMNPvdkLmwYsZT7bF8F0WUHo6/view?usp=sharing) · [Practice folder](website/materials/getting-started/claude-workshop-brief.zip) · deck source in `decks/2026-12-29_getting-started-with-claude/` |
+| Getting started with Claude for research | Prof Dr Kamarul Imran Musa | [Slides](https://drkim-getting-started-with-claude-usm.share.connect.posit.cloud/) · [Practice folder](website/materials/getting-started/claude-workshop-brief.zip) · deck source in `decks/2026-12-29_getting-started-with-claude/` |
 | Predicting biomedical outcomes with Claude | Dr Tengku Ahmad Damitri Al-Astani | Coming soon |
 | Modelling complex biomedical data with Claude | Assoc Prof Dr Wong Kah Keng | Coming soon |
 | Making sense of statistical models with Claude | Dr Wan Nor Arifin Wan Mansor | [Slides](https://wnarifin.github.io/workshop/stats_claude2026_ppsp/slides.html) · [Draft report (PDF)](https://wnarifin.github.io/workshop/stats_claude2026_ppsp/draft_report_MJMS.pdf) · [Practice files (zip)](https://wnarifin.github.io/workshop/stats_claude2026_ppsp/share.zip) |
